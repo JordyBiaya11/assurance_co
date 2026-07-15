@@ -1,0 +1,31 @@
+# Éditeurs de code
+.vscode/
+.idea/
+*.sublime-*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers de configuration (sensible)
+config/database.php
+
+# Dossiers d'uploads (images)
+uploads/
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.cache
+
+# Fichiers de base de données
+*.sqlite
+*.db
+
+# Fichiers de sauvegarde
+*.bak
+*.old
+*.swp
+
+# Fichiers de session PHP
+sessions/
